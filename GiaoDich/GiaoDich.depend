@@ -1,0 +1,35 @@
+# depslib dependency file v1.0
+1780207449 source:d:\lab5_oop\giaodich\giaocanho.cpp
+	"GiaoCanHo.h"
+
+1780207450 d:\lab5_oop\giaodich\giaocanho.h
+	"GiaoDich.h"
+
+1780207450 d:\lab5_oop\giaodich\giaodich.h
+	<iostream>
+	<string>
+
+1780207450 source:d:\lab5_oop\giaodich\giaodat.cpp
+	"GiaoDat.h"
+
+1780207449 d:\lab5_oop\giaodich\giaodat.h
+	"GiaoDich.h"
+
+1780207449 source:d:\lab5_oop\giaodich\giaodich.cpp
+	"GiaoDich.h"
+
+1780207449 source:d:\lab5_oop\giaodich\giaonhapho.cpp
+	"GiaoNhaPho.h"
+
+1780207450 d:\lab5_oop\giaodich\giaonhapho.h
+	"GiaoDich.h"
+
+1780207672 source:d:\lab5_oop\giaodich\main.cpp
+	"GiaoDich.h"
+	"GiaoDat.h"
+	"GiaoNhaPho.h"
+	"GiaoCanHo.h"
+	<iostream>
+	<string>
+	<vector>
+

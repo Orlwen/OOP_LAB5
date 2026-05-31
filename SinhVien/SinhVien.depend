@@ -1,0 +1,28 @@
+# depslib dependency file v1.0
+1780207672 source:d:\lab5_oop\sinhvien\main.cpp
+	"SinhVien.h"
+	"SinhVienCaoDang.h"
+	"SinhVienDaiHoc.h"
+	<iostream>
+	<string>
+	<vector>
+
+1780207672 d:\lab5_oop\sinhvien\sinhvien.h
+	<iostream>
+	<string>
+
+1780207672 d:\lab5_oop\sinhvien\sinhviencaodang.h
+	"SinhVien.h"
+
+1780207672 d:\lab5_oop\sinhvien\sinhviendaihoc.h
+	"SinhVien.h"
+
+1780207672 source:d:\lab5_oop\sinhvien\sinhvien.cpp
+	"SinhVien.h"
+
+1780207672 source:d:\lab5_oop\sinhvien\sinhviencaodang.cpp
+	"SinhVienCaoDang.h"
+
+1780207672 source:d:\lab5_oop\sinhvien\sinhviendaihoc.cpp
+	"SinhVienDaiHoc.h"
+

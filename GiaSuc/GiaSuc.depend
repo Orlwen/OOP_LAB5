@@ -1,0 +1,36 @@
+# depslib dependency file v1.0
+1780211599 source:d:\lab5_oop\giasuc\bo.cpp
+	"Bo.h"
+
+1780211599 d:\lab5_oop\giasuc\bo.h
+	"GiaSuc.h"
+
+1780211599 d:\lab5_oop\giasuc\giasuc.h
+	<iostream>
+	<string>
+	<cstdlib>
+	<ctime>
+
+1780211599 source:d:\lab5_oop\giasuc\cuu.cpp
+	"Cuu.h"
+
+1780211599 d:\lab5_oop\giasuc\cuu.h
+	"GiaSuc.h"
+
+1780211599 source:d:\lab5_oop\giasuc\de.cpp
+	"De.h"
+
+1780211599 d:\lab5_oop\giasuc\de.h
+	"GiaSuc.h"
+
+1780211599 source:d:\lab5_oop\giasuc\giasuc.cpp
+	"GiaSuc.h"
+
+1780211599 source:d:\lab5_oop\giasuc\main.cpp
+	"GiaSuc.h"
+	"Bo.h"
+	"Cuu.h"
+	"De.h"
+	<iostream>
+	<vector>
+
